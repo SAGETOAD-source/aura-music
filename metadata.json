@@ -1,0 +1,6 @@
+{
+  "name": "Aura Music",
+  "description": "Premium flagship music streaming, offline downloads, personalized playlists, and immersive visualizers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Aura Music Player",
+  "short_name": "Aura",
+  "description": "Premium flagship music streaming & offline player",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#fb923c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDONLH2-uU4XynxqB11VgbX38G5wxsJOtqeT_AYXXFY_ZeqXLYFXU3lUEE8vQajzZA4hoj-9a6Z7789OH_EcUIidUGjL1t7xFAMr8nAASvK_QOzeA6LsGORO_dZUU55tFWbwuOXX7WTbqZW2zlp0x8EA1Pfm5i7WuX8NyPqjI6Wbz3ZQNUkVqp4QpqpDlNlCqcqRA_IbZNXpAW4ksUbY7EsobGnHINkpD4VjBp8yXiXprYME8PCcXfw",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
